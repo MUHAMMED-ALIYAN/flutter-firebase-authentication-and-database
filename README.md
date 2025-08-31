@@ -1,16 +1,33 @@
-# new_app
+# Flutter Firebase Authentication & Firestore (Week 5)
 
-A new Flutter project.
+This project demonstrates how to integrate **Firebase Authentication** and **Cloud Firestore** with a Flutter app.  
+It includes **Login, Signup, and Profile screens** where user data is stored and retrieved in real-time.  
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## 🚀 Features
+1. **Firebase Authentication**  
+   - Email/Password Signup  
+   - Login & Logout  
+   - Validation and error handling  
 
-A few resources to get you started if this is your first Flutter project:
+2. **Firestore Database**  
+   - Store user details (name & email) during signup  
+   - Retrieve and display user data on profile screen  
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+3. **Profile Screen**  
+   - Shows logged-in user details (name, email, profile picture placeholder)  
+   - Secure access (only logged-in users can view profile)  
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+---
+
+## 🛠️ Technologies Used
+- Flutter  
+- Dart  
+- Firebase Authentication  
+- Cloud Firestore  
+- Firebase Core  
+
+---
+
+
